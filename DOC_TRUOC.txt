@@ -9,7 +9,7 @@ SoLieu/
   12 tệp số liệu, mỗi tệp có bản .dta (Stata) và bản .csv (phần mềm khác).
   Muốn chạy lệnh in trong sách: mở Stata, dùng lệnh cd chuyển tới thư mục này, rồi gõ lệnh như trong bài.
   Bài 2 và Bài 10 không in lệnh use. Trước khi chạy lệnh ở hai bài ấy, gõ: use dtn_tudangky, clear
-  Các bài 18, 19, 20 chạy nối tiếp Bài 16.
+  Các bài 18, 19, 20 chạy nối tiếp Bài 16. Hãy chạy các lệnh ở Bài 16 trước để có tệp dtn_rong; tệp này không có sẵn trong SoLieu/.
 
 TaoSoLieu/
   Các tệp lệnh Stata đã tạo ra 12 tệp trên. Cần Stata 17 trở lên.
