@@ -1,0 +1,19 @@
+TÀI LIỆU BỔ TRỢ
+Sách: Từng bước nhập môn Suy luận nhân quả
+Tác giả: Đỗ Ngọc Kiên, Phạm Hiệp
+
+Toàn bộ số liệu ở đây là GIẢ LẬP, không phải số liệu về người, xã hay tỉnh có thật.
+Bảng tra cứu 7 cuối Chương 8 của sách cho biết mỗi tệp được tạo ra thế nào và dùng ở bài nào.
+
+SoLieu/
+  12 tệp số liệu, mỗi tệp có bản .dta (Stata) và bản .csv (phần mềm khác).
+  Muốn chạy lệnh in trong sách: mở Stata, dùng lệnh cd chuyển tới thư mục này, rồi gõ lệnh như trong bài.
+  Bài 2 và Bài 10 không in lệnh use. Trước khi chạy lệnh ở hai bài ấy, gõ: use dtn_tudangky, clear
+  Các bài 18, 19, 20 chạy nối tiếp Bài 16.
+
+TaoSoLieu/
+  Các tệp lệnh Stata đã tạo ra 12 tệp trên. Cần Stata 17 trở lên.
+  Chép thư mục này ra một chỗ riêng, dùng lệnh cd chuyển tới đó, rồi gõ: do 0_ChayTatCa.do
+  Kết quả là đúng 12 tệp trong SoLieu/, thêm các tệp đuôi _DayDu có sự chăm chỉ, thu nhập khi
+  không học nghề (y0) và tác động thật (tacdong), những điều mà ngoài đời không ai quan sát được.
+  Muốn có bộ số liệu mới để luyện tập, hãy đổi mức tác động hoặc quy tắc chọn người trong tệp lệnh rồi chạy lại.

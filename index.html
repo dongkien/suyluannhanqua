@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tài liệu bổ trợ: Từng bước nhập môn Suy luận nhân quả</title>
+<meta name="description" content="Số liệu giả lập và tệp lệnh Stata đi kèm sách Từng bước nhập môn Suy luận nhân quả.">
+<style>
+:root{--do:#8E1F3A;--nen:#fff;--chu:#222;--phu:#666;--ke:#ddd;--nhat:#f8f3f0}
+@media(prefers-color-scheme:dark){:root{--do:#ef9aae;--nen:#191718;--chu:#e8e4e4;--phu:#aaa;--ke:#444;--nhat:#262122}}
+body{margin:0 auto;max-width:48rem;padding:2.5rem 1.25rem 4rem;background:var(--nen);color:var(--chu);font:1.05rem/1.65 "Segoe UI",Roboto,"Noto Sans","Helvetica Neue",Arial,sans-serif}
+h1{font-size:2rem;line-height:1.25;margin:.2rem 0 .4rem;color:var(--do)} h2{font-size:1.3rem;margin:2.4rem 0 .6rem;color:var(--do)}
+a{color:var(--do)} .phu,.nho{color:var(--phu)} .nho{font-size:.88rem} code{font-size:.88em}
+.nut{display:inline-block;margin:1rem 0 .3rem;padding:.7rem 1.2rem;border-radius:6px;background:#8E1F3A;color:#fff;text-decoration:none;font-weight:bold}
+.khung{overflow-x:auto} table{border-collapse:collapse;width:100%;font-size:.97rem} th,td{text-align:left;vertical-align:top;padding:.55rem .6rem;border-bottom:1px solid var(--ke)} th{background:var(--nhat)}
+.tai{white-space:nowrap} .tai a{margin-right:.5rem;padding:.3rem 0;display:inline-block} li{margin:.3rem 0}
+</style></head><body>
+<p class="phu">Tài liệu bổ trợ</p>
+<h1>Từng bước nhập môn Suy luận nhân quả</h1>
+<p>Đỗ Ngọc Kiên, Phạm Hiệp</p>
+<p>Ở đây có số liệu để chạy các lệnh Stata in trong sách và các tệp lệnh đã tạo ra số liệu ấy. Tất cả đều là số liệu giả lập, không phải số liệu về người, xã hay tỉnh có thật.</p>
+<a class="nut" href="TaiLieuBoTro_SuyLuanNhanQua.zip" download>Tải trọn bộ (zip, 2,1 MB)</a>
+<h2>Cách dùng</h2>
+<ol><li>Tải trọn bộ về rồi giải nén.</li>
+<li>Mở Stata, dùng lệnh <code>cd</code> chuyển tới thư mục <code>SoLieu</code>.</li>
+<li>Gõ lệnh như trong bài. Riêng Bài 2 và Bài 10 không in lệnh mở tệp, bạn gõ trước <code>use dtn_tudangky, clear</code>. Các bài 18, 19, 20 chạy nối tiếp Bài 16.</li></ol>
+<p>Ai không dùng Stata thì lấy bản <code>.csv</code>.</p>
+<h2>Mười hai tệp số liệu</h2>
+<p>Trừ khi bảng ghi khác, số liệu có 4 năm, lớp mở từ đầu năm 3 và khóa học làm thu nhập của người học tăng trung bình khoảng 500 nghìn đồng mỗi tháng. Bảng tra cứu 7 cuối Chương 8 của sách nói kỹ hơn.</p>
+<div class="khung"><table><thead><tr><th>Tên tệp, bài có lệnh</th><th>Ai được học, tác động đặt trước (nghìn đồng/tháng)</th><th>Tải</th></tr></thead><tbody>
+<tr><td><code>dtn_tudangky</code><br><span class="nho">Bài 2, 10, 12, 16, 18-21, 24, 25, 44</span></td><td>Ai muốn học thì đăng ký; người chăm chỉ hay đăng ký hơn</td><td class="tai"><a href="SoLieu/dtn_tudangky.dta" download>.dta</a> <a href="SoLieu/dtn_tudangky.csv" download>.csv</a></td></tr>
+<tr><td><code>dtn_bocthamxa</code><br><span class="nho">Bài 6, 12, 23</span></td><td>Bốc thăm chọn 100 trong 200 xã</td><td class="tai"><a href="SoLieu/dtn_bocthamxa.dta" download>.dta</a> <a href="SoLieu/dtn_bocthamxa.csv" download>.csv</a></td></tr>
+<tr><td><code>dtn_sukien</code><br><span class="nho">Bài 26, 27</span></td><td>Ai muốn học thì đăng ký; 6 năm, lớp mở từ đầu năm 4. Tác động ở năm 4, 5, 6 là 300, 500, 700</td><td class="tai"><a href="SoLieu/dtn_sukien.dta" download>.dta</a> <a href="SoLieu/dtn_sukien.csv" download>.csv</a></td></tr>
+<tr><td><code>dtn_xuhuonglech</code><br><span class="nho">Bài 26, 27</span></td><td>Như <code>dtn_sukien</code>, nhưng dù không học, thu nhập của người đăng ký vẫn tăng nhanh hơn 80 mỗi năm</td><td class="tai"><a href="SoLieu/dtn_xuhuonglech.dta" download>.dta</a> <a href="SoLieu/dtn_xuhuonglech.csv" download>.csv</a></td></tr>
+<tr><td><code>dtn_theodot</code><br><span class="nho">Bài 28, 29</span></td><td>6 năm; mỗi năm từ năm 3 tới năm 5 mở lớp ở thêm 50 xã, còn 50 xã không mở. Tác động là 300 ở năm đầu có lớp, 500 ở năm thứ hai, 700 từ năm thứ ba</td><td class="tai"><a href="SoLieu/dtn_theodot.dta" download>.dta</a> <a href="SoLieu/dtn_theodot.csv" download>.csv</a></td></tr>
+<tr><td><code>dtn_chuoithang</code><br><span class="nho">Bài 30</span></td><td>Số người cả nước đăng ký học trong 48 tháng; miễn học phí từ tháng 25. Tác động: tăng ngay 6 nghìn người, rồi mỗi tháng thêm 0,3 nghìn</td><td class="tai"><a href="SoLieu/dtn_chuoithang.dta" download>.dta</a> <a href="SoLieu/dtn_chuoithang.csv" download>.csv</a></td></tr>
+<tr><td><code>dtn_captinh</code><br><span class="nho">Bài 31</span></td><td>34 tỉnh, 16 năm; chỉ tỉnh 1 dạy nghề miễn phí, từ năm 11. Tác động là 150 ở năm 11, 300 ở năm 12, 400 từ năm 13</td><td class="tai"><a href="SoLieu/dtn_captinh.dta" download>.dta</a> <a href="SoLieu/dtn_captinh.csv" download>.csv</a></td></tr>
+<tr><td><code>dtn_thumoi</code><br><span class="nho">Bài 35</span></td><td>Bốc thăm 2.000 người để gửi thư mời; ai muốn thì đi học</td><td class="tai"><a href="SoLieu/dtn_thumoi.dta" download>.dta</a> <a href="SoLieu/dtn_thumoi.csv" download>.csv</a></td></tr>
+<tr><td><code>dtn_nguong</code><br><span class="nho">Bài 37-40</span></td><td>Hộ dưới 50 điểm được học</td><td class="tai"><a href="SoLieu/dtn_nguong.dta" download>.dta</a> <a href="SoLieu/dtn_nguong.csv" download>.csv</a></td></tr>
+<tr><td><code>dtn_suadiem</code><br><span class="nho">Bài 39</span></td><td>Như <code>dtn_nguong</code>, nhưng một số hộ từ 50 tới dưới 54 điểm xin sửa xuống dưới 50; chỉ có năm 4</td><td class="tai"><a href="SoLieu/dtn_suadiem.dta" download>.dta</a> <a href="SoLieu/dtn_suadiem.csv" download>.csv</a></td></tr>
+<tr><td><code>dtn_nguongmo</code><br><span class="nho">Bài 41</span></td><td>Hộ dưới 50 điểm được ưu tiên nhưng không bắt buộc phải học</td><td class="tai"><a href="SoLieu/dtn_nguongmo.dta" download>.dta</a> <a href="SoLieu/dtn_nguongmo.csv" download>.csv</a></td></tr>
+<tr><td><code>dtn_nhom</code><br><span class="nho">Bài 42, 43</span></td><td>Bốc thăm 2.000 trong 4.000 người. Tác động trung bình khoảng 820 với người cách thị trấn không quá 8 km, 260 với người ở xa hơn</td><td class="tai"><a href="SoLieu/dtn_nhom.dta" download>.dta</a> <a href="SoLieu/dtn_nhom.csv" download>.csv</a></td></tr>
+</tbody></table></div>
+<h2>Tệp lệnh tạo ra số liệu</h2>
+<p>Cần Stata 17 trở lên. Để các tệp này trong một thư mục riêng rồi gõ <code>do 0_ChayTatCa.do</code>, bạn sẽ có lại đúng 12 tệp trên. Đổi mức tác động hay quy tắc chọn người trong tệp lệnh, bạn sẽ có bộ số liệu mới để luyện tập.</p>
+<ul>
+<li><a href="TaoSoLieu/0_ChayTatCa.do" download><code>0_ChayTatCa.do</code></a>: Chạy cả sáu tệp dưới đây</li>
+<li><a href="TaoSoLieu/1_NamTepChinh.do" download><code>1_NamTepChinh.do</code></a>: Tự đăng ký, bốc thăm xã, thư mời, ngưỡng 50 điểm, mở lớp theo đợt</li>
+<li><a href="TaoSoLieu/2_NguongMo.do" download><code>2_NguongMo.do</code></a>: Ngưỡng mờ</li>
+<li><a href="TaoSoLieu/3_SuaDiem.do" download><code>3_SuaDiem.do</code></a>: Có hộ xin sửa điểm</li>
+<li><a href="TaoSoLieu/4_SauNamVaChuoiThang.do" download><code>4_SauNamVaChuoiThang.do</code></a>: Hai tệp 6 năm và chuỗi 48 tháng</li>
+<li><a href="TaoSoLieu/5_CapTinh.do" download><code>5_CapTinh.do</code></a>: 34 tỉnh, 16 năm</li>
+<li><a href="TaoSoLieu/6_BocThamTungNguoi.do" download><code>6_BocThamTungNguoi.do</code></a>: Bốc thăm từng người</li>
+</ul>
+</body></html>
